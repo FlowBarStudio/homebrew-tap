@@ -4,11 +4,11 @@ cask "flowbar" do
 
   url "https://flowbar.dev/download/FlowBar-0.1.0.dmg"
   name "FlowBar"
-  desc "One-tap buttons under Claude Code, on the Mac and the iPhone"
+  desc "One-tap buttons under Claude Code for links, commands, keys and shipping"
   homepage "https://flowbar.dev/"
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "FlowBar.app"
 
